@@ -1,26 +1,26 @@
 # ESB → CDG Cuma–Pazartesi fiyat takibi
 
-- Son kontrol: 2026-12-28T17:03:38.025Z
+- Son kontrol: 2026-12-30T17:36:59.908Z
 - Yolcular: 2 yetişkin + 1 kucakta bebek, gidiş-dönüş toplam (EUR), yalnızca direkt
-- Düşüş: 0, artış: 0, değişmeyen: 0, kontrol edilemeyen: 17
-> ⚠️ Google, otomatik trafik tespit etti (captcha). Tarama durduruldu; bir süre sonra tekrar deneyin.
+- Düşüş: 0, artış: 11, değişmeyen: 0, kontrol edilemeyen: 6
+- Şu an en ucuzu: 12.02.2027 Cum → 15.02.2027 Pzt, 691 EUR
 
 | Gidiş | Dönüş | Şimdi | Önceki | Değişim | Başlangıç | En düşük | Link |
 |---|---|---|---|---|---|---|---|
-| 05.02.2027 Cum | 08.02.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 788 | - | 874 | 613 | - |
-| 12.02.2027 Cum | 15.02.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 683 | - | 839 | 613 | - |
-| 19.02.2027 Cum | 22.02.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 683 | - | 1003 | 613 | - |
+| 05.02.2027 Cum | 08.02.2027 Pzt | 797 | 788 | 🔺 +9 | 874 | 613 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTAyLTA1Ih8KA0VTQhIKMjAyNy0wMi0wNRoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wMi0wOCgAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJWTFGV1FYa3diMWhCV2xsQlJHcFdTbWRDUnkwdExTMHRMUzB0TFhscFltaGhNVUZCUVVGQlIzTXhVRk5qVDNGT2NEUkJFZ1ZXUmpVeE5Sb0xDTFh1QkJBQ0dnTkZWVkk0SEhEQWt3VT0SAggAIgA&hl=en&gl=US&curr=EUR) |
+| 12.02.2027 Cum | 15.02.2027 Pzt | 691 | 683 | 🔺 +8 | 839 | 613 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTAyLTEyIh8KA0VTQhIKMjAyNy0wMi0xMhoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wMi0xNSgAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJVVhSVlptdGlhWFJPVjFsQlJHSkRXbmRDUnkwdExTMHRMUzB0ZVd4ME15MXVNa0ZCUVVGQlIzTXhVRlJGUzA0MlZqUkJFZ1ZXUmpVeE5Sb0xDT3FiQkJBQ0dnTkZWVkk0SEhDQXZBUT0SAggAIgA&hl=en&gl=US&curr=EUR) |
+| 19.02.2027 Cum | 22.02.2027 Pzt | 722 | 683 | 🔺 +39 | 1003 | 613 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTAyLTE5Ih8KA0VTQhIKMjAyNy0wMi0xORoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wMi0yMigAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJVDNwbGNWVXdYM1p3TkdOQlJUZHRVR2RDUnkwdExTMHRMUzB0TFhscFltSm5PVUZCUVVGQlIzTXhVRmN3UmpkNWFFMUJFZ1ZXUmpVeE5Sb0xDTGF6QkJBQ0dnTkZWVkk0SEhDQTFRUT0SAggAIgA&hl=en&gl=US&curr=EUR) |
 | 26.02.2027 Cum | 01.03.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 736 | - | 935 | 613 | - |
 | 05.03.2027 Cum | 08.03.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 1073 | - | 1133 | 1032 | - |
 | 12.03.2027 Cum | 15.03.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 835 | - | 1030 | 835 | - |
 | 19.03.2027 Cum | 22.03.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 796 | - | 848 | 613 | - |
 | 26.03.2027 Cum | 29.03.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 886 | - | 1148 | 613 | - |
 | 02.04.2027 Cum | 05.04.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 944 | - | 1033 | 613 | - |
-| 09.04.2027 Cum | 12.04.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 855 | - | 930 | 613 | - |
-| 16.04.2027 Cum | 19.04.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 1009 | - | 1196 | 613 | - |
-| 23.04.2027 Cum | 26.04.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 950 | - | 1142 | 613 | - |
-| 30.04.2027 Cum | 03.05.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 900 | - | 1097 | 794 | - |
-| 07.05.2027 Cum | 10.05.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 983 | - | 954 | 949 | - |
-| 14.05.2027 Cum | 17.05.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 1048 | - | 1002 | 997 | - |
-| 21.05.2027 Cum | 24.05.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 1086 | - | 1118 | 1086 | - |
-| 28.05.2027 Cum | 31.05.2027 Pzt | - (kontrol tamamlanamadı (hız sınırı)) | 1011 | - | 1069 | 1011 | - |
+| 09.04.2027 Cum | 12.04.2027 Pzt | 865 | 855 | 🔺 +10 | 930 | 613 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTA0LTA5Ih8KA0VTQhIKMjAyNy0wNC0wORoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wNC0xMigAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJU0VWMVZXRXhMVEZyZVhkQlJVSnVRMmRDUnkwdExTMHRMUzB0TFMxNWFYTmxOMEZCUVVGQlIzTXhVVkpuUW5CNFpVZEJFZ1ZXUmpVeE5Sb0xDTEdqQlJBQ0dnTkZWVkk0SEhEUXl3VT0SAggAIgA&hl=en&gl=US&curr=EUR) |
+| 16.04.2027 Cum | 19.04.2027 Pzt | 1020 | 1009 | 🔺 +11 | 1196 | 613 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTA0LTE2Ih8KA0VTQhIKMjAyNy0wNC0xNhoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wNC0xOSgAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJUm1vd05tMVVjMjlyWkVGQlJIQlVTMmRDUnkwdExTMHRMUzE1YVdGcU1TMXVNVUZCUVVGQlIzTXhVVk5CUjNOdlFXTkJFZ1ZXUmpVeE5Sb0xDUENjQmhBQ0dnTkZWVkk0SEhDdXpBWT0SAggAIgA&hl=en&gl=US&curr=EUR) |
+| 23.04.2027 Cum | 26.04.2027 Pzt | 961 | 950 | 🔺 +11 | 1142 | 613 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTA0LTIzIh8KA0VTQhIKMjAyNy0wNC0yMxoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wNC0yNigAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJTFc5ak16ZE5iblpMZWpSQlJITm5OM2RDUnkwdExTMHRMUzE1YVdGcE5TMXVNVUZCUVVGQlIzTXhVVk5yU0dwcmNUSkJFZ1ZXUmpVeE5Sb0xDTDd1QlJBQ0dnTkZWVkk0SEhDYW13WT0SAggAIgA&hl=en&gl=US&curr=EUR) |
+| 30.04.2027 Cum | 03.05.2027 Pzt | 910 | 900 | 🔺 +10 | 1097 | 794 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTA0LTMwIh8KA0VTQhIKMjAyNy0wNC0zMBoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wNS0wMygAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJWTFGV1FYa3diMWhCV2xsQlJHMVhiM2RDUnkwdExTMHRMUzB0TFhscFltaGhNVUZCUVVGQlIzTXhVVlJCVFhabE5uZEJFZ1ZXUmpVeE5Sb0xDTnpHQlJBQ0dnTkZWVkk0SEhDSjhRVT0SAggAIgA&hl=en&gl=US&curr=EUR) |
+| 07.05.2027 Cum | 10.05.2027 Pzt | 995 | 983 | 🔺 +12 | 954 | 949 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTA1LTA3Ih8KA0VTQhIKMjAyNy0wNS0wNxoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wNS0xMCgAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJUVV0amEzUXRiR3g0YURSQlJVZGxVRkZDUnkwdExTMHRMUzB0TFMxNWJHRXhPVUZCUVVGQlIzTXhVVlJuU3pKV1FYZEJFZ1ZXUmpVeE5Sb0xDUCtJQmhBQ0dnTkZWVkk0SEhDbXR3WT0SAggAIgA&hl=en&gl=US&curr=EUR) |
+| 14.05.2027 Cum | 17.05.2027 Pzt | 1060 | 1048 | 🔺 +12 | 1002 | 997 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTA1LTE0Ih8KA0VTQhIKMjAyNy0wNS0xNBoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wNS0xNygAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJTjNwSVFTMWhjRXRJU0RSQlJUUlhOMmRDUnkwdExTMHRMUzB0TFMxNWJIRnJPRUZCUVVGQlIzTXhVRkU0UmpFMlVFdEJFZ1ZXUmpVeE5Sb0xDT2E3QmhBQ0dnTkZWVkk0SEhDUTdRWT0SAggAIgA&hl=en&gl=US&curr=EUR) |
+| 21.05.2027 Cum | 24.05.2027 Pzt | 1099 | 1086 | 🔺 +13 | 1118 | 1086 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTA1LTIxIh8KA0VTQhIKMjAyNy0wNS0yMRoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wNS0yNCgAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJUjJOQ1FYWmhPRFI0TTI5QlJUWkdObEZDUnkwdExTMHRMUzB0ZVdsaVoyZ3hNa0ZCUVVGQlIzTXhVRkpqUWpSMlR5MUJFZ1ZXUmpVeE5Sb0xDTHphQmhBQ0dnTkZWVkk0SEhEUWpRYz0SAggAIgA&hl=en&gl=US&curr=EUR) |
+| 28.05.2027 Cum | 31.05.2027 Pzt | 1023 | 1011 | 🔺 +12 | 1069 | 1011 | [aç](https://www.google.com/travel/flights/search?tfs=CBwQAhpBEgoyMDI3LTA1LTI4Ih8KA0VTQhIKMjAyNy0wNS0yOBoDQ0RHKgJWRjIDNTE1KABqBwgBEgNFU0JyBwgBEgNDREcaIBIKMjAyNy0wNS0zMSgAagcIARIDQ0RHcgcIARIDRVNCQAFAAUAESAFwAYIBCwj___________8BmAEB&tfu=CmxDalJJTjNwSVFTMWhjRXRJU0RSQlJUUmlRVUZDUnkwdExTMHRMUzB0TFMxNWJIRnJPRUZCUVVGQlIzTXhVRk5CUVRsNVMyRkJFZ1ZXUmpVeE5Sb0xDUEdlQmhBQ0dnTkZWVkk0SEhDK3pnWT0SAggAIgA&hl=en&gl=US&curr=EUR) |
