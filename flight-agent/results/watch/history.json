@@ -3699,6 +3699,80 @@
           "reason": "kontrol tamamlanamadı (hız sınırı)"
         }
       }
+    },
+    {
+      "at": "2027-01-01T17:31:12.493Z",
+      "source": "daily",
+      "prices": {
+        "2027-04-02_2027-04-05": {
+          "ok": true,
+          "total": 955
+        },
+        "2027-04-16_2027-04-19": {
+          "ok": true,
+          "total": 1020
+        },
+        "2027-04-23_2027-04-26": {
+          "ok": true,
+          "total": 961
+        },
+        "2027-04-30_2027-05-03": {
+          "ok": true,
+          "total": 910
+        },
+        "2027-05-07_2027-05-10": {
+          "ok": true,
+          "total": 995
+        },
+        "2027-05-14_2027-05-17": {
+          "ok": true,
+          "total": 1060
+        },
+        "2027-05-21_2027-05-24": {
+          "ok": true,
+          "total": 1099
+        },
+        "2027-05-28_2027-05-31": {
+          "ok": true,
+          "total": 1022
+        },
+        "2027-02-05_2027-02-08": {
+          "ok": false,
+          "reason": "gidiş uçuşu gidiş-dönüş aramasında bulunamadı"
+        },
+        "2027-02-12_2027-02-15": {
+          "ok": false,
+          "reason": "kontrol tamamlanamadı (hız sınırı)"
+        },
+        "2027-02-19_2027-02-22": {
+          "ok": false,
+          "reason": "kontrol tamamlanamadı (hız sınırı)"
+        },
+        "2027-02-26_2027-03-01": {
+          "ok": false,
+          "reason": "kontrol tamamlanamadı (hız sınırı)"
+        },
+        "2027-03-05_2027-03-08": {
+          "ok": false,
+          "reason": "kontrol tamamlanamadı (hız sınırı)"
+        },
+        "2027-03-12_2027-03-15": {
+          "ok": false,
+          "reason": "kontrol tamamlanamadı (hız sınırı)"
+        },
+        "2027-03-19_2027-03-22": {
+          "ok": false,
+          "reason": "kontrol tamamlanamadı (hız sınırı)"
+        },
+        "2027-03-26_2027-03-29": {
+          "ok": false,
+          "reason": "kontrol tamamlanamadı (hız sınırı)"
+        },
+        "2027-04-09_2027-04-12": {
+          "ok": false,
+          "reason": "kontrol tamamlanamadı (hız sınırı)"
+        }
+      }
     }
   ]
 }
